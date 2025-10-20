@@ -1,4 +1,4 @@
-# Onebox Assignment (zip-ready)
+# Onebox Assignment
 
 This repository contains a backend (Node + TypeScript) and a minimal frontend (React + Vite) scaffold for the Onebox assignment.
 
